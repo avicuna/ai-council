@@ -1,5 +1,7 @@
 # AI Council — Multi-LLM Orchestrator (Personal Edition)
 
+> **Deprecated:** This standalone Go CLI / MCP server is retired and no longer maintained. Use a skill-based multi-model council workflow in your AI coding harness instead.
+
 Query several AI models in parallel and synthesize their best answer. Three orchestration modes, three cost tiers, per-query cost tracking. Single Go binary — no runtime dependencies.
 
 ## Install
